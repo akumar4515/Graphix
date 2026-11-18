@@ -1,0 +1,335 @@
+{
+  "project": {
+    "name": "Graphix",
+    "description": "A SaaS platform for data import, processing, visualization, interpretation, and reporting. Python processes and analyzes data; the Next.js frontend renders interactive charts with Chart.js.",
+    "architecture_style": "Modular monolith with separately deployable visualization and background-worker processes",
+    "principles": [
+      "Next.js provides the application UI and chart configuration experience.",
+      "Python is the source of truth for data processing, statistical analysis, and chart-ready data preparation.",
+      "Chart.js renders interactive charts in the browser using JSON data and configuration returned by FastAPI.",
+      "Chart configurations are stored as reusable JSON so visualizations can be reopened and regenerated.",
+      "REST APIs handle application operations; background jobs handle long-running processing and report generation.",
+      "Uploaded datasets and generated exports are stored in object storage; PostgreSQL stores application metadata."
+    ]
+  },
+  "frontend": {
+    "application": "Next.js",
+    "framework": "Next.js App Router",
+    "language": "TypeScript",
+    "styling": "Tailwind CSS",
+    "ui_components": "shadcn/ui",
+    "forms_and_validation": [
+      "React Hook Form",
+      "Zod"
+    ],
+    "server_state": "TanStack Query",
+    "client_state": "Zustand",
+    "tables": "TanStack Table",
+    "websocket_client": null,
+    "visualization_display": "Chart.js via react-chartjs-2",
+    "testing": [
+      "Vitest",
+      "Playwright"
+    ],
+    "responsibilities": [
+      "Marketing pages and authentication screens",
+      "Dashboard and project navigation",
+      "Dataset upload, preview, filtering, and column selection",
+      "Visual chart builder controls",
+      "Render interactive charts with Chart.js using backend-provided JSON",
+      "AI insight and report interfaces",
+      "Chart configuration editing, saving, and export controls"
+    ],
+    "modules": [
+      "auth",
+      "dashboard",
+      "projects",
+      "datasets",
+      "data-workspace",
+      "chart-builder",
+      "visualization-workspace",
+      "ai-insights",
+      "reports",
+      "exports",
+      "settings",
+      "billing"
+    ],
+    "chart_rendering": {
+      "library": "Chart.js",
+      "react_integration": "react-chartjs-2",
+      "rendering": "Browser Canvas",
+      "responsibilities": [
+        "Receive chart-ready JSON data and chart specifications from FastAPI.",
+        "Render interactive charts directly in the browser.",
+        "Handle responsive layout, tooltips, legends, hover interactions, and chart presentation.",
+        "Apply user-selected visual settings from the Chart Builder.",
+        "Support chart updates when users change columns, filters, chart types, or styling."
+      ],
+      "initial_chart_types": [
+        "line",
+        "bar",
+        "pie",
+        "doughnut",
+        "scatter",
+        "bubble",
+        "radar",
+        "polarArea"
+      ],
+      "plugins_to_evaluate": [
+        "chartjs-plugin-zoom",
+        "chartjs-plugin-annotation"
+      ],
+      "note": "Chart.js is the primary browser visualization renderer. Do not use Matplotlib WebAgg for the normal interactive chart workflow."
+    }
+  },
+  "backend": {
+    "language": "Python",
+    "api_framework": "FastAPI",
+    "api_style": "REST API returning JSON chart data and chart specifications",
+    "websocket_transport": null,
+    "validation": "Pydantic",
+    "orm": "SQLAlchemy",
+    "migrations": "Alembic",
+    "authentication": "JWT or secure cookie-based sessions; choose one session strategy and implement refresh/revocation safely",
+    "data_processing": [
+      "Pandas",
+      "NumPy"
+    ],
+    "visualization": {
+      "data_preparation": "Prepare validated, chart-ready JSON data and presentation configuration for Chart.js.",
+      "libraries": [
+        "Pandas",
+        "NumPy",
+        "SciPy",
+        "scikit-learn where appropriate"
+      ],
+      "matplotlib": {
+        "role": "Optional server-side use for specialized statistical analysis or export workflows only, if later required.",
+        "primary_chart_renderer": false
+      },
+      "notes": [
+        "FastAPI returns chart data and a renderer-neutral chart specification as JSON.",
+        "The frontend maps the chart specification to supported Chart.js types and options.",
+        "Do not return executable JavaScript or arbitrary Python code as chart configuration.",
+        "Validate chart type, dataset columns, filters, aggregation, and style values on the backend."
+      ]
+    },
+    "background_jobs": {
+      "queue": "Redis",
+      "worker": "Celery",
+      "use_cases": [
+        "Large dataset processing",
+        "AI insight generation",
+        "Bulk exports",
+        "Scheduled reports"
+      ]
+    },
+    "testing": [
+      "Pytest",
+      "HTTPX"
+    ],
+    "modules": [
+      "auth",
+      "users",
+      "projects",
+      "datasets",
+      "data-processing",
+      "visualization",
+      "chart-engine",
+      "ai-insights",
+      "reports",
+      "exports",
+      "billing",
+      "audit-logs"
+    ],
+    "chart_engine": {
+      "design": "Registry-based chart data and specification builders",
+      "purpose": "Prepare normalized chart data and configuration; Chart.js performs browser rendering.",
+      "initial_chart_types": [
+        "line",
+        "bar",
+        "pie",
+        "doughnut",
+        "scatter",
+        "bubble",
+        "radar",
+        "polarArea",
+        "histogram",
+        "heatmap",
+        "boxplot"
+      ],
+      "configuration_contract": {
+        "chart_type": "string",
+        "dataset_id": "string",
+        "x_column": "optional string",
+        "y_columns": [
+          "string"
+        ],
+        "aggregation": "optional string",
+        "filters": "optional array",
+        "style": {
+          "title": "optional string",
+          "x_label": "optional string",
+          "y_label": "optional string",
+          "colors": [
+            "optional hex color strings"
+          ],
+          "grid": "optional boolean",
+          "legend": "optional boolean"
+        }
+      },
+      "response_contract": {
+        "chart_type": "string",
+        "title": "optional string",
+        "data": {
+          "labels": "array, when applicable",
+          "datasets": "array of Chart.js-compatible dataset objects"
+        },
+        "options": "validated Chart.js-compatible presentation options"
+      }
+    }
+  },
+  "data_and_storage": {
+    "primary_database": "PostgreSQL",
+    "database_access": "SQLAlchemy",
+    "schema_migrations": "Alembic",
+    "cache_and_queue": "Redis",
+    "object_storage": "S3-compatible object storage",
+    "store_in_postgresql": [
+      "User and account metadata",
+      "Projects and workspace metadata",
+      "Dataset metadata and column profiles",
+      "Chart configurations",
+      "Visualization metadata",
+      "Report metadata",
+      "Subscription and usage metadata",
+      "Audit events"
+    ],
+    "store_in_object_storage": [
+      "Uploaded CSV and Excel files",
+      "Large source datasets",
+      "Generated PDF and Excel reports",
+      "User-exported files"
+    ],
+    "security": [
+      "Enforce user and project ownership checks on every dataset and chart operation.",
+      "Use private object-storage buckets and short-lived signed URLs.",
+      "Validate file type, size, encoding, and row/column limits.",
+      "Avoid storing raw uploaded files in PostgreSQL.",
+      "Apply retention and cleanup policies to temporary files and WebAgg sessions."
+    ]
+  },
+  "communication": {
+    "rest_api": {
+      "purpose": "Authentication, dataset operations, chart configuration and data, saving, insights, reports, exports, and billing.",
+      "chart_flow": [
+        "Frontend sends dataset ID and chart configuration to FastAPI.",
+        "FastAPI validates permissions, selected columns, filters, and aggregation.",
+        "Pandas and NumPy process the dataset.",
+        "FastAPI returns chart-ready JSON data and validated chart presentation options.",
+        "Next.js passes the response to react-chartjs-2 / Chart.js for browser rendering.",
+        "When settings change, the frontend requests updated data or updates presentation-only options locally as appropriate."
+      ],
+      "example_routes": [
+        "POST /api/v1/auth/register",
+        "POST /api/v1/auth/login",
+        "POST /api/v1/datasets",
+        "GET /api/v1/datasets/{dataset_id}",
+        "GET /api/v1/datasets/{dataset_id}/columns",
+        "POST /api/v1/charts/preview",
+        "POST /api/v1/charts",
+        "GET /api/v1/charts/{chart_id}",
+        "PATCH /api/v1/charts/{chart_id}",
+        "POST /api/v1/insights",
+        "POST /api/v1/reports",
+        "POST /api/v1/exports"
+      ]
+    },
+    "websockets": {
+      "required_for_primary_chart_rendering": false,
+      "purpose": "Not required for standard Chart.js rendering. Add WebSockets later only for genuinely real-time features such as collaborative editing or streaming data."
+    }
+  },
+  "overall_architecture": {
+    "request_flow": [
+      "User uploads a dataset in the Next.js application.",
+      "FastAPI validates the request and stores the file in private object storage.",
+      "Pandas profiles and processes the dataset.",
+      "Frontend receives dataset metadata and available columns.",
+      "User configures a chart through the Graphix Chart Builder.",
+      "Frontend submits a validated chart configuration to FastAPI.",
+      "The backend data engine processes the selected columns, filters, and aggregations.",
+      "FastAPI returns chart-ready JSON data and validated Chart.js presentation options.",
+      "Next.js renders the interactive chart in the browser using react-chartjs-2 and Chart.js.",
+      "User changes chart settings; the frontend updates presentation options locally or requests refreshed chart data from FastAPI.",
+      "Chart configuration and metadata are saved in PostgreSQL.",
+      "Exports and long-running analyses are handled by background workers when appropriate."
+    ],
+    "logical_components": [
+      {
+        "name": "Browser",
+        "technology": "Next.js + Chart.js",
+        "role": "Application UI, chart controls, and interactive chart rendering"
+      },
+      {
+        "name": "API",
+        "technology": "FastAPI",
+        "role": "Authentication and application operations; returns chart-ready JSON"
+      },
+      {
+        "name": "Data engine",
+        "technology": "Pandas, NumPy, SciPy",
+        "role": "Data loading, processing, aggregation, and analysis"
+      },
+      {
+        "name": "Chart specification builder",
+        "technology": "Python",
+        "role": "Builds validated chart data and presentation specifications"
+      },
+      {
+        "name": "Database",
+        "technology": "PostgreSQL",
+        "role": "Persistent application metadata and saved chart configurations"
+      },
+      {
+        "name": "Cache and queue",
+        "technology": "Redis and Celery",
+        "role": "Caching and background jobs"
+      },
+      {
+        "name": "File storage",
+        "technology": "S3-compatible storage",
+        "role": "Datasets and generated files"
+      }
+    ]
+  },
+  "deployment": {
+    "frontend": "Vercel or container hosting",
+    "api": "Container hosting such as Railway",
+    "workers": "Separate worker process when background jobs are introduced",
+    "database": "Managed PostgreSQL",
+    "redis": "Managed Redis",
+    "object_storage": "S3-compatible provider",
+    "edge_requirements": [
+      "HTTPS everywhere",
+      "Request and upload size limits",
+      "Rate limiting",
+      "Authentication and authorization",
+      "Structured logs and error monitoring"
+    ]
+  },
+  "implementation_phases": [
+    "Set up Next.js frontend, FastAPI backend, PostgreSQL, and authentication.",
+    "Implement dataset upload, private storage, and Pandas profiling.",
+    "Build chart configuration schemas and Python chart-data/specification builders.",
+    "Integrate Chart.js and react-chartjs-2 into the Next.js visualization workspace.",
+    "Implement chart saving, reopening, editing, and exports.",
+    "Add AI insights, background processing, reports, and billing."
+  ],
+  "explicit_non_goals": [
+    "Do not use Matplotlib WebAgg as the primary browser chart renderer.",
+    "Do not execute arbitrary Python code submitted by users.",
+    "Do not store large uploaded datasets directly in PostgreSQL.",
+    "Do not return executable JavaScript from the backend; return validated JSON data and options."
+  ]
+}

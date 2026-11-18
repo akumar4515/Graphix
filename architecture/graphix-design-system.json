@@ -1,0 +1,132 @@
+{
+  "name": "Graphix Design System",
+  "version": "1.0.0",
+  "colors": {
+    "brand": {
+      "deepTeal": "#062F32",
+      "sidebarTeal": "#042B2D",
+      "primaryTeal": "#008F83",
+      "brightTeal": "#12B8AE",
+      "cyan": "#20C5D8",
+      "orange": "#FF8A32"
+    },
+    "secondary": {
+      "purple": "#8055E8",
+      "lavender": "#B994FF",
+      "success": "#16A36A"
+    },
+    "background": {
+      "page": "#F5F8FA",
+      "card": "#FFFFFF"
+    },
+    "text": {
+      "primary": "#14252B",
+      "muted": "#66777D",
+      "inverse": "#FFFFFF"
+    },
+    "border": {
+      "default": "#DCE6EA"
+    },
+    "charts": [
+      "#008F83",
+      "#12B8AE",
+      "#20C5D8",
+      "#FF8A32",
+      "#8055E8",
+      "#B994FF"
+    ]
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": "Inter",
+      "fallback": [
+        "Arial",
+        "sans-serif"
+      ],
+      "css": "'Inter', Arial, sans-serif",
+      "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    },
+    "fontWeights": {
+      "regular": 400,
+      "medium": 500,
+      "semibold": 600,
+      "bold": 700,
+      "extrabold": 800
+    },
+    "fontSizes": {
+      "hero": {
+        "size": "48px",
+        "lineHeight": "56px",
+        "weight": 800
+      },
+      "h1": {
+        "size": "40px",
+        "lineHeight": "48px",
+        "weight": 700
+      },
+      "h2": {
+        "size": "36px",
+        "lineHeight": "44px",
+        "weight": 700
+      },
+      "h3": {
+        "size": "24px",
+        "lineHeight": "32px",
+        "weight": 600
+      },
+      "h4": {
+        "size": "18px",
+        "lineHeight": "26px",
+        "weight": 600
+      },
+      "body": {
+        "size": "16px",
+        "lineHeight": "24px",
+        "weight": 400
+      },
+      "small": {
+        "size": "14px",
+        "lineHeight": "20px",
+        "weight": 400
+      },
+      "caption": {
+        "size": "12px",
+        "lineHeight": "16px",
+        "weight": 500
+      }
+    }
+  },
+  "components": {
+    "radius": {
+      "input": "8px",
+      "button": "12px",
+      "card": "16px",
+      "modal": "16px"
+    },
+    "spacing": [
+      "4px",
+      "8px",
+      "12px",
+      "16px",
+      "24px",
+      "32px",
+      "48px",
+      "64px"
+    ],
+    "shadow": {
+      "card": "0 4px 16px rgba(4, 43, 45, 0.06)"
+    }
+  },
+  "usage": {
+    "sidebar": "colors.brand.sidebarTeal",
+    "heroBackground": "colors.brand.deepTeal",
+    "primaryButton": "colors.brand.primaryTeal",
+    "primaryButtonHover": "colors.brand.brightTeal",
+    "secondaryButton": "colors.brand.orange",
+    "pageBackground": "colors.background.page",
+    "cardBackground": "colors.background.card",
+    "mainText": "colors.text.primary",
+    "mutedText": "colors.text.muted",
+    "defaultFont": "typography.fontFamily.css"
+  }
+}
