@@ -1,0 +1,184 @@
+
+:root {
+  /* =================================
+     GRAPHIX DESIGN SYSTEM
+     Version: 1.0.0
+  ================================= */
+
+  /* BRAND COLORS */
+  --color-deep-teal: #062F32;
+  --color-sidebar-teal: #042B2D;
+  --color-primary-teal: #008F83;
+  --color-bright-teal: #12B8AE;
+  --color-cyan: #20C5D8;
+  --color-orange: #FF8A32;
+
+  /* SECONDARY COLORS */
+  --color-purple: #8055E8;
+  --color-lavender: #B994FF;
+  --color-success: #16A36A;
+
+  /* BACKGROUND COLORS */
+  --color-page-bg: #F5F8FA;
+  --color-card-bg: #FFFFFF;
+
+  /* TEXT COLORS */
+  --color-text-primary: #14252B;
+  --color-text-muted: #66777D;
+  --color-text-inverse: #FFFFFF;
+
+  /* BORDER COLORS */
+  --color-border: #DCE6EA;
+
+
+  /* =================================
+     CHART COLORS
+  ================================= */
+
+  --chart-1: #008F83;
+  --chart-2: #12B8AE;
+  --chart-3: #20C5D8;
+  --chart-4: #FF8A32;
+  --chart-5: #8055E8;
+  --chart-6: #B994FF;
+
+
+  /* =================================
+     TYPOGRAPHY
+  ================================= */
+
+  /* Font Family */
+  --font-primary: 'Inter', Arial, sans-serif;
+
+  /* Font Weights */
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  --font-extrabold: 800;
+  
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;     /* 12px */
+  --font-size-sm: 0.875rem;   /* 14px */
+  --font-size-base: 1rem;     /* 16px */
+  --font-size-md: 1.125rem;   /* 18px */
+  --font-size-lg: 1.25rem;    /* 20px */
+  --font-size-xl: 1.5rem;     /* 24px */
+  --font-size-2xl: 1.875rem;  /* 30px */
+  --font-size-3xl: 2.25rem;  /* 36px */
+  --font-size-4xl: 3rem;     /* 48px */
+  --font-size-5xl: 3.75rem;  /* 60px */
+  --font-size-6xl: 4.5rem;   /* 72px */
+
+
+  /* Hero */
+  --font-hero: 48px;
+  --line-hero: 56px;
+  --weight-hero: 800;
+
+  /* Headings */
+  --font-h1: 40px;
+  --line-h1: 48px;
+  --weight-h1: 700;
+
+  --font-h2: 36px;
+  --line-h2: 44px;
+  --weight-h2: 700;
+
+  --font-h3: 24px;
+  --line-h3: 32px;
+  --weight-h3: 600;
+
+  --font-h4: 18px;
+  --line-h4: 26px;
+  --weight-h4: 600;
+
+  /* Body */
+  --font-body: 16px;
+  --line-body: 24px;
+  --weight-body: 400;
+
+  /* Small */
+  --font-small: 14px;
+  --line-small: 20px;
+  --weight-small: 400;
+
+  /* Caption */
+  --font-caption: 12px;
+  --line-caption: 16px;
+  --weight-caption: 500;
+
+
+  /* =================================
+     COMPONENT RADIUS
+  ================================= */
+
+  --radius-input: 8px;
+  --radius-button: 12px;
+  --radius-card: 16px;
+  --radius-modal: 16px;
+
+
+  /* =================================
+     SPACING SYSTEM
+  ================================= */
+
+  --spacing-1: 4px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 24px;
+  --spacing-6: 32px;
+  --spacing-7: 48px;
+  --spacing-8: 64px;
+
+
+  /* =================================
+     SHADOWS
+  ================================= */
+
+  --shadow-card: 0 4px 16px rgba(4, 43, 45, 0.06);
+
+
+  /* =================================
+     USAGE / SEMANTIC VARIABLES
+  ================================= */
+
+  --sidebar-bg: var(--color-sidebar-teal);
+  --hero-bg: var(--color-deep-teal);
+
+  --button-primary: var(--color-primary-teal);
+  --button-primary-hover: var(--color-bright-teal);
+  --button-secondary: var(--color-orange);
+
+  --page-background: var(--color-page-bg);
+  --card-background: var(--color-card-bg);
+
+  --main-text: var(--color-text-primary);
+  --muted-text: var(--color-text-muted);
+
+  --default-font: var(--font-primary);
+}
+
+
+/* =================================
+   GLOBAL DEFAULT STYLES
+================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--default-font);
+  background: var(--page-background);
+  color: var(--main-text);
+}
