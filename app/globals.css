@@ -154,7 +154,7 @@
   --page-background: var(--color-page-bg);
   --card-background: var(--color-card-bg);
 
-  --main-text: var(--color-text-primary);
+  --main-text: var(--color-text-inverse);
   --muted-text: var(--color-text-muted);
 
   --default-font: var(--font-primary);
@@ -169,12 +169,16 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  transition: all 0.2s ease-in-out;
 }
 
 html,
 body {
   width: 100%;
   min-height: 100%;
+  /* overflow-x: clip; */
+   scroll-behavior: smooth;
+
 }
 
 body {
