@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" role="img" aria-labelledby="title">
+<title id="title">Laptop displaying Graphix analytics charts with floating chart cards</title>
+<defs>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#061D2C"/><stop offset="1" stop-color="#0B5360"/></linearGradient>
+ <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#E9FFFF"/><stop offset=".5" stop-color="#9DD9E0"/><stop offset="1" stop-color="#4B9BA7"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1CF4E5"/><stop offset="1" stop-color="#00A9B5"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="12"/></filter>
+ </defs>
+ <ellipse cx="390" cy="430" rx="285" ry="28" fill="#00D9D0" opacity=".2" filter="url(#shadow)"/>
+ <!-- orbit -->
+ <path d="M78 330 C80 120 245 35 438 55 S716 160 680 310 420 430 220 385" fill="none" stroke="#23E8DC" stroke-width="2.5" opacity=".8"/>
+ <path d="M102 355 C160 430 360 468 530 410" fill="none" stroke="#0AB6B2" stroke-width="2" opacity=".55"/>
+ <!-- floating chart card -->
+ <g transform="translate(45 70) rotate(-8)">
+  <rect width="140" height="130" rx="18" fill="#0A7580" fill-opacity=".72" stroke="#42F3E6" stroke-width="2"/>
+  <rect x="22" y="76" width="19" height="34" rx="5" fill="#12D8CA"/>
+  <rect x="54" y="53" width="19" height="57" rx="5" fill="#16C9D0"/>
+  <rect x="86" y="30" width="19" height="80" rx="5" fill="#7DFBF0"/>
+ </g>
+ <!-- floating pie card -->
+ <g transform="translate(600 165) rotate(8)">
+  <rect width="112" height="112" rx="18" fill="#0B6973" fill-opacity=".75" stroke="#45EDE3" stroke-width="2"/>
+  <circle cx="56" cy="56" r="31" fill="none" stroke="#11D8CE" stroke-width="13"/>
+  <path d="M56 25 A31 31 0 0 1 86 63 L56 56Z" fill="#A38BFF"/>
+  <path d="M56 56 L86 63 A31 31 0 0 1 38 84Z" fill="#F9B44B"/>
+ </g>
+ <!-- laptop screen -->
+ <g transform="translate(180 65)">
+  <rect x="0" y="0" width="405" height="275" rx="22" fill="#061B29" stroke="#1CE5D9" stroke-width="4"/>
+  <rect x="13" y="14" width="379" height="247" rx="12" fill="url(#screen)"/>
+  <rect x="31" y="30" width="343" height="24" rx="6" fill="#0B3443"/>
+  <circle cx="46" cy="42" r="4" fill="#16D8CE"/><circle cx="61" cy="42" r="4" fill="#8B7BFF"/><circle cx="76" cy="42" r="4" fill="#FFB64D"/>
+  <rect x="31" y="70" width="158" height="78" rx="9" fill="#0D3A4A"/>
+  <rect x="204" y="70" width="170" height="78" rx="9" fill="#0D3A4A"/>
+  <rect x="31" y="161" width="343" height="83" rx="9" fill="#0D3443"/>
+  <g fill="#13D8CD">
+   <rect x="48" y="111" width="13" height="24" rx="3"/><rect x="72" y="96" width="13" height="39" rx="3"/><rect x="96" y="82" width="13" height="53" rx="3"/><rect x="120" y="101" width="13" height="34" rx="3"/>
+  </g>
+  <circle cx="286" cy="109" r="28" fill="none" stroke="#12D8CA" stroke-width="11"/>
+  <path d="M286 81 A28 28 0 0 1 312 118" fill="none" stroke="#A58BFF" stroke-width="11"/>
+  <path d="M49 220 L91 200 130 209 168 181 210 195 252 174 292 187 354 167" fill="none" stroke="#18DCD0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 230 L91 218 130 222 168 207 210 216 252 199 292 207 354 190" fill="none" stroke="#A78BFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <!-- laptop base -->
+ <path d="M158 342 L607 342 L676 391 Q682 401 665 405 L113 405 Q96 401 104 391Z" fill="url(#metal)" stroke="#68D5D8" stroke-width="2"/>
+ <path d="M190 350 H575 L619 385 H153Z" fill="#7BBBC5" opacity=".75"/>
+ <path d="M324 353 H448 L461 365 H311Z" fill="#397E8C" opacity=".7"/>
+ <path d="M104 405 Q380 430 665 405" fill="none" stroke="#D8FFFF" stroke-width="3" opacity=".7"/>
+</svg>

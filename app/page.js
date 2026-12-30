@@ -1,3 +1,4 @@
+import { FaFileCsv, FaFileExcel, FaMinus, FaPlug } from "react-icons/fa6";
 import styles from "./index.module.css";
 import {
   IoArrowForwardOutline,
@@ -7,6 +8,7 @@ import {
   IoBulbOutline,
   IoDocumentTextOutline,
 } from "react-icons/io5";
+import { SiGooglesheets, SiMysql, SiPostgresql } from "react-icons/si";
 export default function Home() {
   const heroBottom = [
     {
@@ -31,6 +33,33 @@ export default function Home() {
     },
   ];
 
+  const ImportSource=[
+    {
+      icon:FaFileExcel,
+      name:"Excel"
+    },
+    {
+      icon:FaFileCsv,
+      name:"CSV"
+    },
+    {
+      icon:SiGooglesheets,
+      name:"Google Sheet"
+    },
+    {
+      icon:SiMysql,
+      name:"MySQL"
+    },
+    {
+    icon:SiPostgresql,
+    name:"PostgreSQL"
+    },
+    {
+      icon:FaPlug,
+      name:"API (REST)"
+    }
+  ]
+
   return (
     <main className={styles.main}>
       <div className={styles.hero}>
@@ -45,15 +74,15 @@ export default function Home() {
             charts, AI insights, and easy reports
           </p>
           <button className={styles.sec1GetStart}>
-            Get started Free{" "}
+            Get started
             <IoArrowForwardOutline className={styles.arrowIcon} />
           </button>
         </div>
         <div className={styles.heroSec2}>
-          <img src="/hero.png" alt="hero" className={styles.heroImg} />
+          <img src="/home-hero-img.svg" alt="hero" className={styles.heroImg} />
         </div>
       </div>
-      <div className={styles.heroBottom}>
+      <section className={styles.heroBottom}>
         {heroBottom.map((data, index) => {
           const Icon = data.icon;
 
@@ -70,8 +99,29 @@ export default function Home() {
             </div>
           );
         })}
-      </div>
-      
+      </section>
+      <section className={styles.body}>
+        <div className={styles.bodyHead}>
+          <FaMinus color="cyan" />
+          <p>
+            Getting started easy
+          </p>
+        </div>
+        <div className={styles.bodyMain}>
+          <div className={styles.sec1}>
+            <p className={styles.sec1Head}>Import. Visualize. Analyze</p>
+            <p className={styles.sec1Subhead}>Bring your data from any source, create stunning visualizations, and uncover valuable insights</p>
+            <div className={styles.importFrom}>
+              <p className={styles.importFromHead}>Import from</p>
+              <div className={styles.importSource}>
+                
+              </div>
+            </div>
+          </div>
+          <div></div>
+          <div></div>
+        </div>
+      </section>
     </main>
   );
 }

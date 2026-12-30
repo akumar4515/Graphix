@@ -1,0 +1,29 @@
+<svg preserveAspectRatio="none" viewBox="0 0 1600 519.3298969072165" xmlns="http://www.w3.org/2000/svg" style="max-height: 500px" width="1600" height="519.3298969072165">
+<defs>
+  <linearGradient y2="1" x2="1" y1="0" x1="0" id="base">
+    <stop stop-color="#062D38" offset="0"/>
+    <stop stop-color="#00545A" offset=".52"/>
+    <stop stop-color="#09A9A7" offset="1"/>
+  </linearGradient>
+  <linearGradient y2="1" x2="1" y1="0" x1="0" id="waveA">
+    <stop stop-color="#087A7D"/><stop stop-color="#00B8B1" offset=".55"/><stop stop-color="#064B58" offset="1"/>
+  </linearGradient>
+  <linearGradient y2=".4" x2="1" y1="0" x1="0" id="waveB">
+    <stop stop-color="#063B49"/><stop stop-color="#078E91" offset=".5"/><stop stop-color="#16D6C8" offset="1"/>
+  </linearGradient>
+  <linearGradient y2="0" x2="1" y1="0" x1="0" id="waveC">
+    <stop stop-opacity=".0" stop-color="#0AD7CD"/><stop stop-opacity=".65" stop-color="#13DCCF" offset=".45"/><stop stop-opacity=".9" stop-color="#B7FFF8" offset="1"/>
+  </linearGradient>
+  <filter height="160%" width="160%" y="-30%" x="-30%" id="glow">
+    <feGaussianBlur stdDeviation="13"/>
+  </filter>
+</defs>
+<rect fill="url(#base)" height="620" width="1600"/>
+<path opacity=".78" fill="url(#waveA)" d="M0 370 C180 275 245 470 420 410 S690 250 860 345 1110 470 1290 330 1470 210 1600 275 V620 H0Z"/>
+<path opacity=".8" fill="url(#waveB)" d="M0 430 C180 335 290 520 470 440 S760 300 930 400 1150 510 1325 390 1490 310 1600 350 V620 H0Z"/>
+<path opacity=".86" fill="#053D4A" d="M0 505 C190 420 315 570 500 500 S760 400 960 475 1190 560 1390 460 1510 425 1600 450 V620 H0Z"/>
+<path opacity=".8" stroke-width="3" stroke="#20E8DC" fill="none" d="M0 370 C180 275 245 470 420 410 S690 250 860 345 1110 470 1290 330 1470 210 1600 275"/>
+<path opacity=".45" stroke-width="2" stroke="#8BFFF5" fill="none" d="M0 430 C180 335 290 520 470 440 S760 300 930 400 1150 510 1325 390 1490 310 1600 350"/>
+<path filter="url(#glow)" opacity=".28" stroke-width="22" stroke="url(#waveC)" fill="none" d="M0 540 C220 470 340 600 540 530 S800 450 990 525 1240 600 1420 510 1530 490 1600 500"/>
+<ellipse filter="url(#glow)" opacity=".12" fill="#20DCD2" ry="170" rx="290" cy="105" cx="1250"/>
+</svg>

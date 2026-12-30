@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" role="img" aria-labelledby="title desc">
+<title id="title">Graphix analytics dashboard illustration</title>
+<desc id="desc">A floating analytics dashboard with metric cards, line chart, category donut chart, glowing rising bars and curved orbit lines.</desc>
+<defs>
+ <linearGradient id="frame" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#064353"/><stop offset="1" stop-color="#032B39"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#EAF3FA"/></linearGradient>
+ <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#24F7E8"/><stop offset="1" stop-color="#008D9B"/></linearGradient>
+ <linearGradient id="orbit" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17EBDD" stop-opacity="0"/><stop offset=".5" stop-color="#35F8E9" stop-opacity=".9"/><stop offset="1" stop-color="#C0FFF8" stop-opacity="0"/></linearGradient>
+ <filter id="shadow" x="-25%" y="-25%" width="160%" height="170%"><feDropShadow dx="0" dy="16" stdDeviation="15" flood-color="#001D2B" flood-opacity=".42"/></filter>
+ <filter id="glow" x="-80%" y="-50%" width="260%" height="220%"><feGaussianBlur stdDeviation="11"/></filter>
+</defs>
+<!-- Orbit curves behind the interface -->
+<path d="M28 410 C85 100 360 15 625 86 S900 300 730 450 265 535 80 390" fill="none" stroke="url(#orbit)" stroke-width="3"/>
+<path d="M70 440 C175 175 405 95 650 160 S845 320 690 420 315 485 145 370" fill="none" stroke="#37F4E6" stroke-width="1.5" opacity=".32"/>
+<circle cx="625" cy="86" r="5" fill="#B8FFF7"/><circle cx="80" cy="390" r="4" fill="#B8FFF7"/>
+<!-- Glowing bars to the right -->
+<g opacity=".28" filter="url(#glow)" fill="#12E8DB">
+ <rect x="695" y="265" width="42" height="190" rx="10"/>
+ <rect x="755" y="218" width="42" height="237" rx="10"/>
+ <rect x="815" y="164" width="42" height="291" rx="10"/>
+</g>
+<g fill="url(#bar)" stroke="#52F7ED" stroke-width="1.5">
+ <rect x="695" y="265" width="42" height="190" rx="9"/>
+ <rect x="755" y="218" width="42" height="237" rx="9"/>
+ <rect x="815" y="164" width="42" height="291" rx="9"/>
+</g>
+<g fill="#C5FFFA" opacity=".45">
+ <rect x="703" y="276" width="5" height="164" rx="2"/>
+ <rect x="763" y="229" width="5" height="211" rx="2"/>
+ <rect x="823" y="175" width="5" height="265" rx="2"/>
+</g>
+<!-- Dashboard window -->
+<g filter="url(#shadow)">
+ <rect x="18" y="28" width="710" height="438" rx="27" fill="url(#frame)" stroke="#13DCCE" stroke-width="3"/>
+ <circle cx="50" cy="58" r="8" fill="#F05B79"/><circle cx="76" cy="58" r="8" fill="#FFC443"/><circle cx="102" cy="58" r="8" fill="#46DC85"/>
+ <!-- sidebar -->
+ <g font-family="Arial,sans-serif" fill="#D8F8F7" font-size="15">
+  <g fill="#11DCCE"><rect x="43" y="119" width="12" height="28" rx="3"/><rect x="61" y="105" width="12" height="42" rx="3"/><rect x="79" y="90" width="12" height="57" rx="3"/></g>
+  <rect x="34" y="174" width="132" height="34" rx="10" fill="#078B8D"/>
+  <text x="55" y="196" font-weight="700">▣ Dashboard</text>
+  <text x="52" y="236">♧ Charts</text><text x="52" y="275">▤ Reports</text><text x="52" y="314">✧ Insights</text><text x="52" y="353">⚙ Settings</text>
+ </g>
+ <!-- Main dashboard surface -->
+ <rect x="180" y="76" width="530" height="368" rx="17" fill="url(#panel)"/>
+ <g font-family="Arial,sans-serif" fill="#10243D">
+  <text x="205" y="110" font-size="20" font-weight="700">Analytics Overview</text>
+  <text x="605" y="109" font-size="11" fill="#52677C">Last 30 Days⌄</text>
+  <!-- KPI cards -->
+  <rect x="199" y="128" width="157" height="76" rx="11" fill="#FFFFFF"/>
+  <rect x="366" y="128" width="157" height="76" rx="11" fill="#FFFFFF"/>
+  <rect x="533" y="128" width="157" height="76" rx="11" fill="#FFFFFF"/>
+  <rect x="211" y="143" width="31" height="31" rx="8" fill="#E4F6FF"/>
+  <path d="M220 165v-14h14v14zm4-10h7m-7 5h7" fill="none" stroke="#159DDB" stroke-width="2"/>
+  <text x="250" y="151" font-size="11" fill="#5C6C80">Total Data</text><text x="250" y="175" font-size="21" font-weight="700">24.8K</text><text x="250" y="193" font-size="10" fill="#00A88C">↗ +12%</text>
+  <rect x="378" y="143" width="31" height="31" rx="8" fill="#F0E9FF"/><path d="M393 149c-7 0-9 8-5 12v6h10v-6c4-4 2-12-5-12Z" fill="none" stroke="#8D62E8" stroke-width="2"/>
+  <text x="417" y="151" font-size="11" fill="#5C6C80">Insights</text><text x="417" y="175" font-size="21" font-weight="700">86</text><text x="417" y="193" font-size="10" fill="#00A88C">↗ +8%</text>
+  <rect x="545" y="143" width="31" height="31" rx="8" fill="#E8F5FF"/><path d="M554 150h11l6 6v15h-17Z M565 150v6h6 M558 164h9m-9 5h9" fill="none" stroke="#159DDB" stroke-width="2"/>
+  <text x="584" y="151" font-size="11" fill="#5C6C80">Reports</text><text x="584" y="175" font-size="21" font-weight="700">12</text><text x="584" y="193" font-size="10" fill="#00A88C">↗ +20%</text>
+  <!-- Line chart -->
+  <rect x="199" y="218" width="326" height="205" rx="11" fill="#FFFFFF"/>
+  <g stroke="#E2EAF2" stroke-width="1"><path d="M229 260H505M229 300H505M229 340H505M229 380H505"/><path d="M229 240V398M275 240V398M321 240V398M367 240V398M413 240V398M459 240V398M505 240V398" opacity=".4"/></g>
+  <g font-size="10" fill="#60738A"><text x="203" y="263">60k</text><text x="203" y="303">40k</text><text x="203" y="343">20k</text><text x="215" y="401">0</text></g>
+  <path d="M230 350 L275 319 L321 331 L367 292 L413 308 L459 270 L505 238 L505 398 L230 398Z" fill="#12CFC4" opacity=".11"/>
+  <path d="M230 350 L275 319 L321 331 L367 292 L413 308 L459 270 L505 238" fill="none" stroke="#0BBFC1" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M230 371 L275 347 L321 359 L367 330 L413 344 L459 317 L505 288" fill="none" stroke="#8A62E8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#0BBFC1"><circle cx="230" cy="350" r="4"/><circle cx="275" cy="319" r="4"/><circle cx="321" cy="331" r="4"/><circle cx="367" cy="292" r="4"/><circle cx="413" cy="308" r="4"/><circle cx="459" cy="270" r="4"/><circle cx="505" cy="238" r="4"/></g>
+  <g font-size="10" fill="#52677C"><text x="223" y="416">Mon</text><text x="269" y="416">Tue</text><text x="315" y="416">Wed</text><text x="361" y="416">Thu</text><text x="408" y="416">Fri</text><text x="453" y="416">Sat</text><text x="497" y="416">Sun</text></g>
+  <!-- Donut -->
+  <rect x="536" y="218" width="154" height="205" rx="11" fill="#FFFFFF"/>
+  <text x="553" y="245" font-size="14" font-weight="700">Categories</text>
+  <circle cx="595" cy="319" r="39" fill="none" stroke="#13C6BC" stroke-width="15"/>
+  <path d="M595 280 A39 39 0 0 1 633 313" fill="none" stroke="#8C62E9" stroke-width="15"/>
+  <path d="M633 313 A39 39 0 0 1 582 356" fill="none" stroke="#219AD8" stroke-width="15"/>
+  <path d="M582 356 A39 39 0 0 1 557 331" fill="none" stroke="#F2B14A" stroke-width="15"/>
+  <g font-size="9.5" fill="#334A62"><circle cx="646" cy="281" r="4" fill="#13C6BC"/><text x="654" y="284">Electronics</text><circle cx="646" cy="303" r="4" fill="#8C62E9"/><text x="654" y="306">Fashion</text><circle cx="646" cy="325" r="4" fill="#219AD8"/><text x="654" y="328">Books</text><circle cx="646" cy="347" r="4" fill="#F2B14A"/><text x="654" y="350">Others</text></g>
+ </g>
+</g>
+</svg>

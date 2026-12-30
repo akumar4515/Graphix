@@ -186,3 +186,29 @@ body {
   background: var(--page-background);
   color: var(--main-text);
 }
+/* Entire scrollbar */
+::-webkit-scrollbar {
+    width: 9px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+    background: #F5F8FA;
+}
+
+/* Thumb */
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(
+        180deg,
+        #12B8AE,
+        #008F83
+    );
+
+    border-radius: 20px;
+    border: 2px solid #F5F8FA;
+}
+
+/* Hover */
+::-webkit-scrollbar-thumb:hover {
+    background: #062F32;
+}

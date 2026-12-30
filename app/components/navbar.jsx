@@ -5,6 +5,7 @@ import { useState,useEffect } from "react";
 import { usePathname } from "next/navigation";
 import styles from "./navbar.module.css";
 import { IoMenuOutline, IoCloseOutline } from "react-icons/io5";
+import { FaGoogle } from "react-icons/fa6";
 import { useRouter } from "next/navigation";
 
 const Navbar = () => {
@@ -65,8 +66,7 @@ const Navbar = () => {
         </div>
 
         <div className={styles.auth}>
-          <div className={styles.login} onClick={()=>router.push('/login')}>Login</div>
-          <div className={styles.getStart}>Get Started Free</div>
+          <div className={styles.getStart}>Login / Get Started with <FaGoogle/></div>
           {isMenuOpen ? (
             <IoCloseOutline
               className={styles.menuIcon}
@@ -120,8 +120,7 @@ const Navbar = () => {
           </div>
 
           <div className={styles.sideAuth}>
-            <div className={styles.sideLogin}>Login</div>
-            <div className={styles.sideGetStart}>Get Started Free</div>
+            <div className={styles.sideGetStart}><p>Login / Get Started with</p> <FaGoogle/></div>
           </div>
         </div>
       )}

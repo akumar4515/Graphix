@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 520" preserveAspectRatio="none">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#032F3A"/>
+    <stop offset=".48" stop-color="#00434D"/>
+    <stop offset="1" stop-color="#007F7D"/>
+  </linearGradient>
+  <linearGradient id="waveDeep" x1="0" y1="0" x2="1" y2=".15">
+    <stop stop-color="#063B48"/><stop offset=".45" stop-color="#00636A"/><stop offset="1" stop-color="#08A9A4"/>
+  </linearGradient>
+  <linearGradient id="waveMid" x1="0" y1="0" x2="1" y2=".3">
+    <stop stop-color="#07505A"/><stop offset=".55" stop-color="#078B8C"/><stop offset="1" stop-color="#13C9BE"/>
+  </linearGradient>
+  <linearGradient id="waveLight" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#05A6A0" stop-opacity=".12"/><stop offset=".52" stop-color="#13DCCF" stop-opacity=".5"/><stop offset="1" stop-color="#A4FFF5" stop-opacity=".88"/>
+  </linearGradient>
+  <radialGradient id="topGlow">
+    <stop stop-color="#37F2E4" stop-opacity=".55"/><stop offset="1" stop-color="#37F2E4" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="softBlur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="28"/></filter>
+</defs>
+<rect width="1536" height="520" fill="url(#bg)"/>
+<ellipse cx="1320" cy="45" rx="330" ry="245" fill="url(#topGlow)" filter="url(#softBlur)" opacity=".85"/>
+<path d="M0 315 C145 250 205 365 345 330 S540 210 675 280 835 375 980 300 1160 210 1295 280 1455 355 1536 260 V520 H0Z" fill="url(#waveDeep)" opacity=".94"/>
+<path d="M0 365 C150 300 245 420 390 365 S585 270 720 340 890 415 1030 345 1190 265 1330 335 1470 405 1536 335 V520 H0Z" fill="url(#waveMid)" opacity=".88"/>
+<path d="M0 425 C155 365 270 470 430 420 S625 345 790 405 965 470 1110 410 1275 350 1415 405 1500 430 1536 405 V520 H0Z" fill="#033844" opacity=".84"/>
+<path d="M0 315 C145 250 205 365 345 330 S540 210 675 280 835 375 980 300 1160 210 1295 280 1455 355 1536 260" fill="none" stroke="#20E7DC" stroke-width="3" opacity=".82"/>
+<path d="M0 365 C150 300 245 420 390 365 S585 270 720 340 890 415 1030 345 1190 265 1330 335 1470 405 1536 335" fill="none" stroke="#8BFFF5" stroke-width="1.7" opacity=".42"/>
+<path d="M0 445 C175 390 280 490 455 440 S660 375 820 430 1010 485 1160 435 1320 385 1460 430 1510 445 1536 438" fill="none" stroke="url(#waveLight)" stroke-width="13" opacity=".35"/>
+<path d="M960 0 C1110 75 1180 8 1310 72 S1460 120 1536 65 V0Z" fill="url(#waveLight)" opacity=".56"/>
+<path d="M1110 0 C1240 65 1370 28 1536 105" fill="none" stroke="#62FFF1" stroke-width="2" opacity=".35"/>
+</svg>
