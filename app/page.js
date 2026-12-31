@@ -1,4 +1,4 @@
-import { FaFileCsv, FaFileExcel, FaMinus, FaPlug } from "react-icons/fa6";
+import { FaFileCsv, FaFileExcel, FaForward, FaMinus, FaPlug } from "react-icons/fa6";
 import styles from "./index.module.css";
 import {
   IoArrowForwardOutline,
@@ -33,32 +33,38 @@ export default function Home() {
     },
   ];
 
-  const ImportSource=[
+  const ImportSource = [
     {
-      icon:FaFileExcel,
-      name:"Excel"
+      icon: FaFileExcel,
+      name: "Excel",
+      color: "#217346",
     },
     {
-      icon:FaFileCsv,
-      name:"CSV"
+      icon: FaFileCsv,
+      name: "CSV",
+      color: "#16A34A",
     },
     {
-      icon:SiGooglesheets,
-      name:"Google Sheet"
+      icon: SiGooglesheets,
+      name: "Google Sheet",
+      color: "#0F9D58",
     },
     {
-      icon:SiMysql,
-      name:"MySQL"
+      icon: SiMysql,
+      name: "MySQL",
+      color: "#4479A1",
     },
     {
-    icon:SiPostgresql,
-    name:"PostgreSQL"
+      icon: SiPostgresql,
+      name: "PostgreSQL",
+      color: "#4169E1",
     },
     {
-      icon:FaPlug,
-      name:"API (REST)"
-    }
-  ]
+      icon: FaPlug,
+      name: "API (REST)",
+      color: "#64748B",
+    },
+  ];
 
   return (
     <main className={styles.main}>
@@ -68,7 +74,7 @@ export default function Home() {
             Data visualization Platform{" "}
             <IoTrendingUp className={styles.trendIcon} />
           </h4>
-          <h1 className={styles.sec1Head}>Turns Data into Clear Insights</h1>
+          <h1 className={styles.HeroSec1Head}>Turns Data into Clear Insights</h1>
           <p className={styles.sec1Text}>
             Import, visualize, analyze and interpret your data with powerful
             charts, AI insights, and easy reports
@@ -103,23 +109,49 @@ export default function Home() {
       <section className={styles.body}>
         <div className={styles.bodyHead}>
           <FaMinus color="cyan" />
-          <p>
-            Getting started easy
-          </p>
+          <p>Getting started easy</p>
         </div>
         <div className={styles.bodyMain}>
           <div className={styles.sec1}>
             <p className={styles.sec1Head}>Import. Visualize. Analyze</p>
-            <p className={styles.sec1Subhead}>Bring your data from any source, create stunning visualizations, and uncover valuable insights</p>
+            <p className={styles.sec1SubHead}>
+              Bring your data from any source, create stunning visualizations,
+              and uncover valuable insights
+            </p>
             <div className={styles.importFrom}>
               <p className={styles.importFromHead}>Import from</p>
               <div className={styles.importSource}>
-                
+                {ImportSource.map((data, index) => {
+                  const Icon = data.icon;
+
+                  return (
+                    <div className={styles.sourceItem} key={index}>
+                      <Icon style={{ color: data.color, fontSize:"24px"}} />
+                      <p>{data.name}</p>
+                    </div>
+                  );
+                })}
               </div>
             </div>
+            <button className={styles.startNow}>Start now <IoArrowForwardOutline/></button>
           </div>
-          <div></div>
-          <div></div>
+          <div className={styles.sec2}>
+            <div className={styles.item}>
+              <h3>Import Your Data</h3>
+              <p>upload or connect your data from multiple sources.</p>
+            </div>
+            <div className={styles.item}>
+              <h3>Create Visualizations</h3>
+              <p>Build interactive charts and dashboards.</p>
+            </div>
+            <div className={styles.item}>
+              <h3>Share & Collaborate</h3>
+              <p>Export reports or share with your team.</p>
+            </div>
+          </div>
+          <div className={styles.sec3}>
+            <img src="/main-sales-chart.svg"></img>
+          </div>
         </div>
       </section>
     </main>

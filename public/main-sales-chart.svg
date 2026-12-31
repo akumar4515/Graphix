@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="270" viewBox="0 0 520 270" role="img" aria-labelledby="title desc">
+  <title id="title">Sales chart</title>
+  <desc id="desc">Line chart comparing this year and last year from January to December.</desc>
+  <defs>
+    <linearGradient id="tealArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16b8b5" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#16b8b5" stop-opacity=".025"/>
+    </linearGradient>
+    <linearGradient id="purpleArea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9149e8" stop-opacity=".17"/>
+      <stop offset="1" stop-color="#9149e8" stop-opacity=".025"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="270" fill="#fff"/>
+  <!-- Legend -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="#17213c">
+    <circle cx="365" cy="15" r="5" fill="#12b8b4"/><text x="376" y="19">This Year</text>
+    <circle cx="445" cy="15" r="5" fill="#9149e8"/><text x="456" y="19">Last Year</text>
+  </g>
+  <!-- Grid -->
+  <g stroke="#e4ebf2" stroke-width="1">
+    <path d="M48 42H500 M48 87H500 M48 132H500 M48 177H500 M48 222H500"/>
+    <path d="M48 42V222 M86 42V222 M124 42V222 M162 42V222 M200 42V222 M238 42V222 M276 42V222 M314 42V222 M352 42V222 M390 42V222 M428 42V222 M466 42V222 M500 42V222" opacity=".45"/>
+  </g>
+  <path d="M48 42V222H500" fill="none" stroke="#d6e0ea" stroke-width="1.2"/>
+  <!-- Y labels -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#24304b" text-anchor="end">
+    <text x="39" y="226">0k</text><text x="39" y="181">20k</text>
+    <text x="39" y="136">40k</text><text x="39" y="91">60k</text><text x="39" y="56">80k</text>
+  </g>
+  <!-- Areas -->
+  <path d="M48 171 L86 158 L124 143 L162 140 L200 130 L238 112 L276 122 L314 92 L352 91 L390 98 L428 80 L466 49 L500 49 L500 222 L48 222Z" fill="url(#tealArea)"/>
+  <path d="M48 193 L86 186 L124 176 L162 168 L200 164 L238 151 L276 155 L314 136 L352 126 L390 130 L428 119 L466 102 L500 95 L500 222 L48 222Z" fill="url(#purpleArea)"/>
+  <!-- Lines -->
+  <path d="M48 171 L86 158 L124 143 L162 140 L200 130 L238 112 L276 122 L314 92 L352 91 L390 98 L428 80 L500 49" fill="none" stroke="#12b8b4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48 193 L86 186 L124 176 L162 168 L200 164 L238 151 L276 155 L314 136 L352 126 L390 130 L428 119 L466 102 L500 95" fill="none" stroke="#9149e8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Points -->
+  <g fill="#12b8b4">
+    <circle cx="48" cy="171" r="3.6"/><circle cx="86" cy="158" r="3.6"/><circle cx="124" cy="143" r="3.6"/>
+    <circle cx="162" cy="140" r="3.6"/><circle cx="200" cy="130" r="3.6"/><circle cx="238" cy="112" r="3.6"/>
+    <circle cx="276" cy="122" r="3.6"/><circle cx="314" cy="92" r="3.6"/><circle cx="352" cy="91" r="3.6"/>
+    <circle cx="390" cy="98" r="3.6"/><circle cx="428" cy="80" r="3.6"/><circle cx="500" cy="49" r="3.6"/>
+  </g>
+  <g fill="#9149e8">
+    <circle cx="48" cy="193" r="3.6"/><circle cx="86" cy="186" r="3.6"/><circle cx="124" cy="176" r="3.6"/>
+    <circle cx="162" cy="168" r="3.6"/><circle cx="200" cy="164" r="3.6"/><circle cx="238" cy="151" r="3.6"/>
+    <circle cx="276" cy="155" r="3.6"/><circle cx="314" cy="136" r="3.6"/><circle cx="352" cy="126" r="3.6"/>
+    <circle cx="390" cy="130" r="3.6"/><circle cx="428" cy="119" r="3.6"/><circle cx="500" cy="95" r="3.6"/>
+  </g>
+  <!-- Months -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="600" fill="#17213c" text-anchor="middle">
+    <text x="48" y="246">Jan</text><text x="86" y="246">Feb</text><text x="124" y="246">Mar</text>
+    <text x="162" y="246">Apr</text><text x="200" y="246">May</text><text x="238" y="246">Jun</text>
+    <text x="276" y="246">Jul</text><text x="314" y="246">Aug</text><text x="352" y="246">Sep</text>
+    <text x="390" y="246">Oct</text><text x="428" y="246">Nov</text><text x="500" y="246">Dec</text>
+  </g>
+</svg>
